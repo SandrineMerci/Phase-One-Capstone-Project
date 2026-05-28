@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" alignment="CENTER" xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.igirepay.lab3.ui.RegisterController">
+    <TextField fx:id="nameField" promptText="Full Name" prefWidth="250"/>
+    <TextField fx:id="emailField" promptText="Email" prefWidth="250"/>
+    <TextField fx:id="phoneField" promptText="Phone" prefWidth="250"/>
+    <PasswordField fx:id="pinField" promptText="PIN" prefWidth="250"/>
+    <PasswordField fx:id="confirmPinField" promptText="Confirm PIN" prefWidth="250"/>
+    <Label fx:id="errorLabel" style="-fx-text-fill: red;"/>
+    <Button text="Register" onAction="#handleRegister" prefWidth="100"/>
+    <Button text="Back to Login" onAction="#goToLogin" prefWidth="100"/>
+</VBox>

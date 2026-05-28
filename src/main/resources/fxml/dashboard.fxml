@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.igirepay.lab3.ui.DashboardController">
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="10" style="-fx-background-color: #1a1f3a; -fx-padding: 15 30;">
+            <Label text="IgirePay" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #4361ee;"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Label fx:id="welcomeLabel" style="-fx-text-fill: white;"/>
+            <Button text="Logout" onAction="#logout" style="-fx-background-color: #e63946; -fx-text-fill: white;"/>
+        </HBox>
+    </top>
+    <center>
+        <VBox spacing="20" style="-fx-padding: 30;">
+            <!-- Balance Cards -->
+            <HBox spacing="20" alignment="CENTER">
+                <VBox style="-fx-background-color: #1e2448; -fx-background-radius: 15; -fx-padding: 20;" HBox.hgrow="ALWAYS">
+                    <Label text="Total Balance" style="-fx-text-fill: #b0b3c8;"/>
+                    <Label fx:id="totalBalanceLabel" text="0.00" style="-fx-font-size: 28px; -fx-font-weight: bold; -fx-text-fill: #4c9aff;"/>
+                </VBox>
+                <VBox style="-fx-background-color: #1e2448; -fx-background-radius: 15; -fx-padding: 20;" HBox.hgrow="ALWAYS">
+                    <Label text="Wallet" style="-fx-text-fill: #b0b3c8;"/>
+                    <Label fx:id="walletBalanceLabel" text="0.00" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #4c9aff;"/>
+                </VBox>
+                <VBox style="-fx-background-color: #1e2448; -fx-background-radius: 15; -fx-padding: 20;" HBox.hgrow="ALWAYS">
+                    <Label text="Savings" style="-fx-text-fill: #b0b3c8;"/>
+                    <Label fx:id="savingsBalanceLabel" text="0.00" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #4c9aff;"/>
+                </VBox>
+            </HBox>
+            <!-- Action Buttons -->
+            <HBox spacing="15" alignment="CENTER">
+                <Button text="Manage Accounts" onAction="#manageAccounts" prefWidth="150"/>
+                <Button text="Transactions" onAction="#transactions" prefWidth="150"/>
+                <Button text="History" onAction="#history" prefWidth="150"/>
+                <Button text="Reports" onAction="#reports" prefWidth="150"/>
+                <Button text="Change PIN" onAction="#changePin" prefWidth="120" style="-fx-background-color: #2a2f55;"/>
+            </HBox>
+
+            <Label text="Recent Transactions (Last 10)" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+            <TableView fx:id="recentTable" prefHeight="250">
+                <columns>
+                    <TableColumn text="Date/Time" fx:id="colDate" prefWidth="150"/>
+                    <TableColumn text="Type" fx:id="colTransactionType" prefWidth="100"/>
+                    <TableColumn text="Amount" fx:id="colAmount" prefWidth="100"/>
+                    <TableColumn text="Status" fx:id="colStatus" prefWidth="150"/>
+                </columns>
+            </TableView>
+        </VBox>
+    </center>
+</BorderPane>

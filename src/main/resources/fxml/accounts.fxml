@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.igirepay.lab3.ui.AccountsController">
+    <top>
+        <HBox alignment="CENTER_RIGHT" style="-fx-padding: 10;">
+            <Button text="← Back to Dashboard" onAction="#backToDashboard" style="-fx-background-color: #2a2f55;"/>
+        </HBox>
+    </top>
+    <center>
+        <HBox spacing="30" style="-fx-padding: 30;">
+            <VBox spacing="15" style="-fx-background-color: #1a1f3a; -fx-background-radius: 20; -fx-padding: 20;" HBox.hgrow="ALWAYS">
+                <Label text="Create New Account" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+                <ComboBox fx:id="accountTypeCombo" promptText="Account Type" prefWidth="200"/>
+                <TextField fx:id="initialBalanceField" promptText="Initial Balance"/>
+                <Button text="Create" onAction="#createAccount"/>
+            </VBox>
+            <VBox spacing="15" style="-fx-background-color: #1a1f3a; -fx-background-radius: 20; -fx-padding: 20;" HBox.hgrow="ALWAYS">
+                <Label text="Your Accounts" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+                <ListView fx:id="accountsListView" prefHeight="200"/>
+                <Button text="Delete Selected" onAction="#deleteAccount" styleClass="button-danger"/>
+            </VBox>
+        </HBox>
+    </center>
+</BorderPane>
