@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.igirepay.lab3.ui.HistoryController">
+    <top>
+        <HBox alignment="CENTER_RIGHT" style="-fx-padding: 10;">
+            <Button text="← Back to Dashboard" onAction="#backToDashboard" style="-fx-background-color: #2a2f55;"/>
+        </HBox>
+    </top>
+    <center>
+        <VBox spacing="10" style="-fx-padding: 20;">
+            <Label text="Transaction History" style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: white;"/>
+            <HBox spacing="10">
+                <TextField fx:id="accountIdField" promptText="Enter Account Number (e.g., 45676543)" HBox.hgrow="ALWAYS"/>
+                <Button text="Load History" onAction="#loadHistory" style="-fx-background-color: #4361ee;"/>
+            </HBox>
+            <TableView fx:id="historyTable" prefHeight="400">
+                <columns>
+                    <TableColumn text="Reference ID" fx:id="colRef" prefWidth="200"/>
+                    <TableColumn text="Type" fx:id="colType" prefWidth="100"/>
+                    <TableColumn text="Amount" fx:id="colAmount" prefWidth="100"/>
+                    <TableColumn text="Status" fx:id="colStatus" prefWidth="120"/>
+                    <TableColumn text="Date/Time" fx:id="colDate" prefWidth="180"/>
+                </columns>
+            </TableView>
+        </VBox>
+    </center>
+</BorderPane>

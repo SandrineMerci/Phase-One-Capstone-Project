@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.igirepay.lab3.ui.ReportsController">
+    <top>
+        <HBox alignment="CENTER_RIGHT" style="-fx-padding: 10;">
+            <Button text="← Back to Dashboard" onAction="#backToDashboard" style="-fx-background-color: #2a2f55;"/>
+        </HBox>
+    </top>
+    <center>
+        <VBox spacing="10" alignment="CENTER" style="-fx-padding: 20;">
+            <TextField fx:id="accountIdField" promptText="Account ID" prefWidth="300"/>
+            <Button text="Export CSV" onAction="#exportCSV" prefWidth="200"/>
+            <DatePicker fx:id="datePicker" promptText="Select Date" prefWidth="300"/>
+            <Button text="Daily Summary" onAction="#dailySummary" prefWidth="200"/>
+            <TextArea fx:id="reportArea" prefHeight="200" prefWidth="400"/>
+        </VBox>
+    </center>
+</BorderPane>

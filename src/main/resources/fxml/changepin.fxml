@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.igirepay.lab3.ui.ChangePinController">
+    <top>
+        <HBox alignment="CENTER_RIGHT" style="-fx-padding: 10;">
+            <Button text="← Back to Dashboard" onAction="#backToDashboard" style="-fx-background-color: #2a2f55;"/>
+        </HBox>
+    </top>
+    <center>
+        <VBox spacing="10" alignment="CENTER" style="-fx-padding: 50;">
+            <PasswordField fx:id="oldPinField" promptText="Old PIN" prefWidth="250"/>
+            <PasswordField fx:id="newPinField" promptText="New PIN" prefWidth="250"/>
+            <PasswordField fx:id="confirmPinField" promptText="Confirm New PIN" prefWidth="250"/>
+            <Button text="Change PIN" onAction="#changePin" prefWidth="150"/>
+            <Label fx:id="messageLabel" style="-fx-text-fill: #4c9aff;"/>
+        </VBox>
+    </center>
+</BorderPane>

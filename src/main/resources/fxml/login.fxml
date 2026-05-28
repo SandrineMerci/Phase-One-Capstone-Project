@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.igirepay.lab3.ui.LoginController">
+    <center>
+        <VBox alignment="CENTER" spacing="20" style="-fx-background-color: #0a0e27;">
+            <VBox alignment="CENTER" spacing="15" maxWidth="400" style="-fx-background-color: #1a1f3a; -fx-background-radius: 20; -fx-padding: 40;">
+                <Label text="IgirePay" style="-fx-font-size: 32px; -fx-font-weight: bold; -fx-text-fill: #4361ee;"/>
+                <Label text="Secure Digital Wallet" style="-fx-font-size: 14px; -fx-text-fill: #b0b3c8;"/>
+                <TextField fx:id="emailField" promptText="Email Address" prefWidth="300">
+                    <VBox.margin><Insets top="20"/></VBox.margin>
+                </TextField>
+                <PasswordField fx:id="pinField" promptText="PIN"/>
+                <Label fx:id="errorLabel" style="-fx-text-fill: #e63946; -fx-font-size: 12px;"/>
+                <Button text="Sign In" onAction="#handleLogin" prefWidth="300"/>
+                <Button text="Create Account" onAction="#showRegister" styleClass="button-secondary" prefWidth="300"/>
+                <Label text="Secure transactions with idempotency" style="-fx-font-size: 11px; -fx-text-fill: #7c7f9e;"/>
+            </VBox>
+        </VBox>
+    </center>
+</BorderPane>

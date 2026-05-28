@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.igirepay.lab3.ui.TransactionsController">
+    <top>
+        <HBox alignment="CENTER_RIGHT" style="-fx-padding: 10;">
+            <Button text="← Back to Dashboard" onAction="#backToDashboard" style="-fx-background-color: #2a2f55;"/>
+        </HBox>
+    </top>
+    <center>
+        <VBox spacing="20" alignment="CENTER" style="-fx-padding: 30;">
+            <VBox style="-fx-background-color: #1a1f3a; -fx-background-radius: 20; -fx-padding: 30;" maxWidth="450">
+                <Label text="Make a Transaction" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: white;"/>
+                <Separator/>
+                <ComboBox fx:id="txTypeCombo" promptText="Transaction Type" prefWidth="300"/>
+                <TextField fx:id="accountIdField" promptText="Your Account Number (e.g., 45676543)"/>
+                <TextField fx:id="amountField" promptText="Amount"/>
+                <TextField fx:id="toAccountField" promptText="Destination Account Number (for Transfer)" visible="false"/>
+                <Label fx:id="statusLabel" style="-fx-text-fill: #4c9aff;"/>
+                <Button text="Execute Transaction" onAction="#executeTransaction" prefWidth="300"/>
+            </VBox>
+        </VBox>
+    </center>
+</BorderPane>
